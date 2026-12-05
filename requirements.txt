@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+python-docx
+# optional extra models (the pipeline uses them automatically if installed):
+statsmodels
+prophet
